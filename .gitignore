@@ -1,0 +1,50 @@
+# --- [ CORE LARAVEL ] ---
+/vendor
+/node_modules
+.env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+.phpunit.cache
+/storage/*.key
+/storage/logs
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/pail
+/public/storage
+/auth.json
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+
+# --- [ FRONTEND & INERTIA ] ---
+/public/build
+/public/hot
+/public/fonts-manifest.dev.json
+/bootstrap/ssr
+# Jika folder SSR kamu ada di resources (biasanya untuk build):
+/resources/js/ssr_dist
+
+# --- [ AI AGENTS & TOOLING (Laravel Boost/Cursor/Codex) ] ---
+/.codex
+/.cursor
+/.cursorrules
+/.junie
+/.mcp
+/.laravel-boost
+
+# --- [ IDE & SYSTEM ] ---
+/.idea
+/.nova
+/.vscode
+/.zed
+.DS_Store
+Thumbs.db
+*.log
+
+# --- [ DATABASE (Jika pakai SQLite untuk lokal) ---
+/database/*.sqlite
+/database/*.sqlite-journal
