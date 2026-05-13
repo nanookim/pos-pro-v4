@@ -25,3 +25,24 @@ Route::middleware('auth')->group(function () {
 });
 
 require __DIR__.'/auth.php';
+
+
+/*
+|--------------------------------------------------------------------------
+| Tambahan Rute POS (Point of Sale)
+|--------------------------------------------------------------------------
+*/
+Route::middleware(['auth', 'verified'])->group(function () {
+    
+    // Manajemen Produk (CRUD)
+    // Route::resource('products', ProductController::class);
+
+    // Transaksi Kasir
+    // Route::get('/pos', [TransactionController::class, 'index'])->name('pos.index');
+    // Route::post('/pos/checkout', [TransactionController::class, 'store'])->name('pos.checkout');
+
+    // Manajemen User (Admin Only)
+    // Route::middleware('can:manage-users')->group(function () {
+    //     Route::resource('users', UserController::class);
+    // });
+});
